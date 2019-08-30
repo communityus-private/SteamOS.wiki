@@ -1,5 +1,6 @@
-sudo nano /etc/apt/sources.list
+`sudo nano /etc/apt/sources.list`
 
+> append
 ```
 deb http://repo.steampowered.com/steamos clockwerk main contrib non-free
 deb-src http://repo.steampowered.com/steamos clockwerk main contrib non-free
@@ -13,4 +14,4 @@ deb-src http://security.debian.org/ jessie/updates main contrib non-free
 deb [check-valid-until=no] http://archive.debian.org/debian jessie-backports main contrib non-free
 deb-src [check-valid-until=no] http://archive.debian.org/debian jessie-backports main contrib non-free
 ```
-sudo echo "Acquire::Check-Valid-Until false;" | sudo tee -a /etc/apt/apt.conf.d/10-nocheckvalid
+`sudo echo "Acquire::Check-Valid-Until false;" | sudo tee -a /etc/apt/apt.conf.d/10-nocheckvalid`
