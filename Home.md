@@ -1,8 +1,8 @@
-Welcome to the SteamOS wiki!
+sudo nano /etc/apt/sources.list
 
 ```
-echo deb http://repo.steampowered.com/steamos clockwerk main contrib non-free
-echo deb-src http://repo.steampowered.com/steamos clockwerk main contrib non-free
+deb http://repo.steampowered.com/steamos clockwerk main contrib non-free
+deb-src http://repo.steampowered.com/steamos clockwerk main contrib non-free
 
 deb http://cdn-fastly.deb.debian.org/debian/ jessie main contrib non-free
 deb-src http://cdn-fastly.deb.debian.org/debian/ jessie main contrib non-free
