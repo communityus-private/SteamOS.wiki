@@ -59,3 +59,16 @@ deb-src http://security.debian.org/ jessie/updates main contrib non-free
 deb [check-valid-until=no] http://archive.debian.org/debian jessie-backports main contrib non-free
 deb-src [check-valid-until=no] http://archive.debian.org/debian jessie-backports main contrib non-free
 ```
+
+# Jessie
+```
+nano /etc/apt/sources.list
+FROM JESSIE
+deb http://httpredir.debian.org/debian jessie main
+deb http://httpredir.debian.org/debian jessie-updates main
+deb http://security.debian.org jessie/updates main
+TO STRETCH
+deb http://httpredir.debian.org/debian stretch main
+deb http://httpredir.debian.org/debian stretch-updates main
+deb http://security.debian.org stretch/updates main
+```
